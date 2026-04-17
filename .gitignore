@@ -1,0 +1,28 @@
+/.env
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+# Variables de entorno con credenciales
+.env
+
+# Directorios generados por Airflow
+logs/
+plugins/
+config/
+
+# Archivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Reportes generados
+*.pdf
+*.xlsx
+*.csv
+
+# Docker
+.docker/
